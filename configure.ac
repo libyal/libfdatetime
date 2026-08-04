@@ -2,7 +2,7 @@ AC_PREREQ([2.71])
 
 AC_INIT(
   [libfdatetime],
-  [20260624],
+  [20260804],
   [https://github.com/libyal/libfdatetime/issues])
 
 AC_CONFIG_SRCDIR(
