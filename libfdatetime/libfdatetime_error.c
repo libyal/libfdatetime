@@ -77,7 +77,7 @@ int libfdatetime_error_sprint(
  */
 int libfdatetime_error_backtrace_fprint(
      libfdatetime_error_t *error,
-      FILE *stream )
+     FILE *stream )
 {
 	int print_count = 0;
 
